@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhura Shinde | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar container">
+      <h2 class="logo">Madhura<span>.</span></h2>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact" class="contact-btn">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="hero container">
+
+      <div class="hero-left" data-aos="fade-right">
+        <p class="intro">Hello 👋 I'm</p>
+
+        <h1>Madhura Satish Shinde</h1>
+
+        <h3>Computer Science Engineering Student | Aspiring Software Engineer</h3>
+
+        <p class="hero-desc">
+          I am a passionate Computer Science Engineering student focused on programming and web development.
+          I enjoy building real-world projects, problem solving, and learning new technologies.
+          Along with technical skills, I also have leadership experience as Marketing Head and strong communication skills.
+        </p>
+
+        <div class="hero-highlights">
+          <div class="highlight-box">
+            <h4>🎓 Education</h4>
+            <p>B.Tech CSE (2023–2027)</p>
+          </div>
+
+          <div class="highlight-box">
+            <h4>🏆 Achievement</h4>
+            <p>Runner-Up at IIT Bombay NEC</p>
+          </div>
+
+          <div class="highlight-box">
+            <h4>💼 Leadership</h4>
+            <p>Marketing Head (CSESA)</p>
+          </div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Work</a>
+          <a href="Madhura_Shinde_Resume.pdf" class="btn-outline" download>Download Resume</a>
+        </div>
+
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/madhura-shinde-54b9aa276" target="_blank">LinkedIn ↗</a>
+          <a href="https://github.com/madhurashinde7777-stack" target="_blank">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left">
+        <div class="profile-circle">
+          <img src="Madhu photo.png" alt="Madhura Shinde">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+
+      <p class="section-text">
+        I am <b>Madhura Satish Shinde</b>, currently pursuing <b>B.Tech in Computer Science Engineering</b> from
+        <b>Government College of Engineering, Kolhapur</b> (2023–2027).
+        I have a strong interest in software development, programming, and web development.
+        <br><br>
+        I have worked on projects like <b>Swaccha Brigade</b>, <b>BookMyShow Clone</b>,
+        <b>Spotify Clone</b>, and a <b>Finance Dashboard</b>, which helped me strengthen my technical and teamwork skills.
+        <br><br>
+        I also have leadership experience as a <b>Marketing Head</b> at CSESA and Marketing Co-Head at E-Cell.
+        I am proud to be recognized as <b>Second Runner-Up</b> in the <b>National Entrepreneurship Challenge (IIT Bombay)</b>
+        and <b>Western Entrepreneurship Challenge</b>. I enjoy learning and contributing to innovative teams.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section bg" id="skills" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Programming</h3>
+          <p>C, C++, Java, Python</p>
+        </div>
+
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, JavaScript (Basic)</p>
+        </div>
+
+        <div class="card">
+          <h3>Core Concepts</h3>
+          <p>OOP, DBMS Fundamentals, Data Structures (Basic)</p>
+        </div>
+
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <p>Leadership, Communication, Teamwork, Time Management</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Projects -->
+  <section class="section" id="projects" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title">Work</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Swaccha Brigade</h3>
+          <p>
+            A group-based project aimed at promoting cleanliness awareness and supporting social responsibility.
+          </p>
+          <span class="tag">Group Project</span>
+        </div>
+
+        <div class="card">
+          <h3>BookMyShow Clone</h3>
+          <p>
+            A BookMyShow clone replicating the movie ticket booking interface with clean UI.
+          </p>
+          <span class="tag">Group Project</span>
+        </div>
+
+        <div class="card">
+          <h3>Spotify Clone</h3>
+          <p>
+            A Spotify clone UI project including music listing and player interface.
+          </p>
+          <span class="tag">Individual</span>
+        </div>
+
+        <div class="card">
+          <h3>Finance Dashboard</h3>
+          <p>
+            A finance dashboard showing income, expenses and summary insights in a structured layout.
+          </p>
+          <span class="tag">Individual</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="section bg" id="achievements" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title">Achievements</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Second Runner-Up</h3>
+          <p>National Entrepreneurship Challenge (NEC), IIT Bombay</p>
+        </div>
+
+        <div class="card">
+          <h3>Second Runner-Up</h3>
+          <p>Western Entrepreneurship Challenge (WEC), KIT Kolhapur</p>
+        </div>
+
+        <div class="card">
+          <h3>Marketing Head</h3>
+          <p>Computer Science Engineering Student Association (CSESA)</p>
+        </div>
+
+        <div class="card">
+          <h3>Marketing Co-Head</h3>
+          <p>Entrepreneurship Cell (E-Cell), GCOE Kolhapur</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Email</h3>
+          <p>shindemadhura0209@gmail.com</p>
+        </div>
+
+        <div class="card">
+          <h3>Phone</h3>
+          <p>+91 9156196900</p>
+        </div>
+
+        <div class="card">
+          <h3>LinkedIn</h3>
+          <p>
+            <a href="https://www.linkedin.com/in/madhura-shinde-54b9aa276" target="_blank">
+              linkedin.com/in/madhura-shinde-54b9aa276
+            </a>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>GitHub</h3>
+          <p>
+            <a href="https://github.com/madhurashinde7777-stack" target="_blank">
+              github.com/madhurashinde7777-stack
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Madhura Satish Shinde</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- AOS Animation JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
